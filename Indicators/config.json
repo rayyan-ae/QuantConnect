@@ -1,0 +1,9 @@
+{
+    "algorithm-language": "Python",
+    "parameters": {},
+    "description": "identify if SPY is in an uptrend or downtrend using indicators",
+    "cloud-id": 26596416,
+    "organization-id": "ea33588d19c0945d5fa5036b6c6d2ba4",
+    "python-venv": 1,
+    "encrypted": false
+}
